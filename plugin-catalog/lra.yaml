@@ -1,0 +1,21 @@
+name: lra
+repo: https://github.com/Mr-Process/lra-hermes-plugin
+sha: d6ab63ff0bc77caaa1f951ca279a50de722bfd5f
+description: >-
+  Run durable Long-Running Agents (LRA) software missions from Hermes: start a mission, poll
+  its verification-gated checklist, stop it.
+maintainer: Mr-Process
+tier: community
+category: automation
+requires_hermes: ">=0.21.5"
+docs_url: https://github.com/Mr-Process/lra-hermes-plugin#readme
+version: "0.1.0"
+readme: true
+capabilities:
+  provides_tools:
+    - lra_mission_start
+    - lra_mission_status
+    - lra_mission_stop
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
